@@ -1,10 +1,12 @@
 import logging
+import os
 from telegram import Update
 from telegram.ext import ApplicationBuilder, CommandHandler, MessageHandler, filters, ContextTypes
 from openai import OpenAI
 
 TELEGRAM_BOT_TOKEN = "8756289712:AAEHiGu54wqkpmsUeyymwA1GcLsP1FCUBuE"
-OPENAI_API_KEY = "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"
+OPENAI_API_KEY = os.getenv("OPENAI_API_KEY")
+
 
 client = OpenAI(api_key=OPENAI_API_KEY)
 logging.basicConfig(level=logging.INFO)
