@@ -4,7 +4,7 @@ from telegram.ext import ApplicationBuilder, CommandHandler, MessageHandler, fil
 from openai import OpenAI
 
 TELEGRAM_BOT_TOKEN = "8756289712:AAEHiGu54wqkpmsUeyymwA1GcLsP1FCUBuE"
-OPENAI_API_KEY = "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"
+OPENAI_API_KEY = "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"
 
 client = OpenAI(api_key=OPENAI_API_KEY)
 logging.basicConfig(level=logging.INFO)
